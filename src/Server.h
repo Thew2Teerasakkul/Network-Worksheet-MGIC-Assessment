@@ -14,6 +14,7 @@ class Server
 	void run();
 	void listen(sf::TcpSocket& c_socket);
 	void send(std::string& message, sf::TcpSocket& c_socket);
+	void relay(std::string buffer, sf::TcpSocket& c_socket);
 	void input();
 
 
