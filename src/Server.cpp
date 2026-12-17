@@ -34,7 +34,7 @@ workers.emplace_back([&]
 		std::cout << "Disconnect detected" << std::endl;
 		std::lock_guard<std::mutex> lck(mutex);
 
-		for (int i = 0; i < connections.size(); ++i)
+		for (int i = 0; i < connections.size(); i++)
 		{
 			if (connections[i]->getRemotePort() == c_sock.getRemotePort())
 			{

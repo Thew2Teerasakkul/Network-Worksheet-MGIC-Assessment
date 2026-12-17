@@ -42,9 +42,10 @@ void Game::update(float dt)
 
 void Game::render()
 {
+	board->render();
+
 	if (gameState == MENU) 
 	{
-		board->render();
 		window.draw(hostOption);
 		window.draw(joinOption);
 	}
